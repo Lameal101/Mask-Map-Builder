@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+.vs/
+.idea/
+*.user
+*.suo
+__pycache__/
+legacy/command.bin
+legacy/launch.bin
+legacy/launch.o
+legacy/launch.s
